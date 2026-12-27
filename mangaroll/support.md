@@ -1,6 +1,6 @@
 # サポート / Support
 
-めくり / Mekuri
+マンガロール / Mangaroll
 
 ## お問い合わせ / Contact
 
@@ -16,4 +16,4 @@ For bug reports, please include your device, iOS version and app version (Settin
 
 ---
 
-[めくり / Mekuri](index.md) · [プライバシーポリシー / Privacy Policy](privacy.md)
+[マンガロール / Mangaroll](index.md) · [プライバシーポリシー / Privacy Policy](privacy.md)

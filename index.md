@@ -2,4 +2,4 @@
 
 ## アプリ / Apps
 
-- [めくり / Mekuri](mekuri/index.md) — フォルダの写真・本ビューア / A viewer for folders of photos and book scans
+- [マンガロール / Mangaroll](mangaroll/index.md) — マンガや本のスキャン画像・PDF・写真のビューア / A viewer for scanned manga and books, PDFs and photos

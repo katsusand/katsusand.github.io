@@ -10,9 +10,9 @@ For questions, bug reports and requests, please open an issue on GitHub (a GitHu
 
 **[お問い合わせ / Open an issue](https://github.com/katsusand/katsusand.github.io/issues/new)**
 
-不具合のご報告には、お使いの機種・iOS のバージョン・アプリのバージョン（設定 →「このアプリについて」）を添えていただけると助かります。
+不具合のご報告には、お使いの機種・OS（iOS・iPadOS・Android）のバージョン・アプリのバージョン（設定 →「このアプリについて」）を添えていただけると助かります。
 
-For bug reports, please include your device, iOS version and app version (Settings → About this app).
+For bug reports, please include your device, OS version (iOS, iPadOS or Android) and app version (Settings → About this app).
 
 ---
 

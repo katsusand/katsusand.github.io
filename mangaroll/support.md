@@ -4,9 +4,11 @@
 
 ## お問い合わせ / Contact
 
-ご質問・不具合のご報告・ご要望は、GitHub の Issues からお寄せください（GitHub アカウントが必要です）。
+ご質問・不具合のご報告・ご要望は、メールか GitHub の Issues でお寄せください（Issues には GitHub アカウントが必要です）。
 
-For questions, bug reports and requests, please open an issue on GitHub (a GitHub account is required).
+For questions, bug reports and requests, please send an email or open an issue on GitHub (issues require a GitHub account).
+
+**[dev01@setomon.org](mailto:dev01@setomon.org)**
 
 **[お問い合わせ / Open an issue](https://github.com/katsusand/katsusand.github.io/issues/new)**
 

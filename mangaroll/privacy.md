@@ -14,6 +14,12 @@
 
 このポリシーを変更する場合は、このページでお知らせします。
 
+### 開発者・お問い合わせ
+
+- 開発者：katsusand
+- メール：[dev01@setomon.org](mailto:dev01@setomon.org)
+- [サポートページ](support.md)からもお問い合わせいただけます。
+
 ## English
 
 This app (for iPhone and iPad, and for Android) does not collect any personal information or other data.
@@ -25,6 +31,12 @@ This app (for iPhone and iPad, and for Android) does not collect any personal in
 - Files in iCloud Drive, Google Drive and other cloud storage are loaded by the operating system or that service's app, under the privacy policy of each service.
 
 Any changes to this policy will be posted on this page.
+
+### Developer and contact
+
+- Developer: katsusand
+- Email: [dev01@setomon.org](mailto:dev01@setomon.org)
+- You can also get in touch through the [support page](support.md).
 
 ---
 
